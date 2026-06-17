@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: iranyekan;
+  src: url(/asset/font/91132cbab2bc931d-s.p.woff2);
+}
+.hero-section {
+  display: grid;
+}
+.hero-section {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: whitesmoke;
+  padding: 10px;
+}
+.hero-section-header2 {
+  background-color: whitesmoke;
+  grid-template-columns: 1fr 2fr 1fr;
+  border: 1px solid black;
+  border: 1px solid;
+  padding: 6px;
+  margin: 7px;
+  font-size: 14px;
+  text-align: center;
+  gap: 10px;
+}
+.hero-section-header3 {
+  background-color: whitesmoke;
+  grid-template-rows: 200px 70px;
+  border: 1px solid black;
+  padding: 7px;
+  font-size: 10px;
+  text-align: center;
+  gap: 10px;
+}
+.hero-section-header-4 {
+  display: grid;
+  grid-template-rows:  150px 150px;
+  border: 1px solid black;
+  padding: 24px;
+}
+.hero-section-header-5{
+display: grid;
+grid: template columns 100px 30px;
+border: 1px solid black;
+
+}
